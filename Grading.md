@@ -6,3 +6,7 @@
 
 ### Todo
 - Add new tests to ensure full coverage
+
+## Others
+### [Integrate new XML format in frontend](https://github.com/source-academy/cadet-frontend/wiki/Grading)
+### [Refactoring Autograder](https://github.com/source-academy/grader/wiki/Grading)
