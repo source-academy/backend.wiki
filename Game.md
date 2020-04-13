@@ -2,7 +2,7 @@
 
 In coordination with https://github.com/source-academy/cadet-frontend/pull/1058, this project aims to extend the cadet backend to allow storage of game data in backend.
 
-Improvent:
+Improvement:
 Previously the user's game data (story to play, collectibles, status of game inside a story...) is stored in local storage, making it troublesome for user to change another device to play the game.
 Now the cadet backend is enabled to store user's game data.
 
@@ -19,10 +19,9 @@ Achieved by:
     * Reset functions: currently, the game_states can be reset to default status, in case of unwanted updates. In this development, this functionality serves as a helper in testing. In future development, more functions can be specified, such as reseting collectibles, reseting completed_quests or deleting one particular collectible.
 4. Properly adjust other parts of the backend to fit the new functionality.
     * The router file is updated with added routes to the newly implemented functions.
+    * The user_controller file is modified to serves as bridge between the router.ex and game_states.ex.
     * The user_view file is updated so that the rendering of index.json file can now include the user's game_states.
-5. Modified 
 
 To do:
-* Since this development is driven by the need of 19/20 cp3108 game, it is not clear whether the functions added in current implementation are enough to satisfy all the need of game development in the future. In other words, more functionalities need to be further specified in the future.
-* Due to constraint of knowledge, exception handling part of newly added functions is to be implemented (in elixir). 
-
+* Since this development is driven by the need of 19/20 cp3108 game team, it is not clear whether the functions added in current implementation are enough to satisfy all the need of game development in the future. In other words, more functionalities need to be further specified later on.
+* Due to constraint of knowledge, exception handling part of newly added functions is to be implemented (in elixir).
