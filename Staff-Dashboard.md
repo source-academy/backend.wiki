@@ -21,7 +21,29 @@ The Source Academy does not have way for staff to keep track of each avenger's g
 + Writing new tests for this component.
 
 # Assessment Uploader
-To be added
+The previous workflow for uploading assessments was very inconvenient, as feedbacked by the professors. The workflow involved uploading the assessment files to a bitbucket repository and the backend only pulls from this repository every hour. This means that assessments cannot be uploaded immediately to the Source Academy. On top of that, once assessments are open, they cannot be changed, not even a minor typo fix can be done without directly accessing the database.
+
+As such, the Assessment Uploader also called the Ground Control provides a UI where the staffs can upload the assessment files anytime they want and it will be immediately parsed and uploaded into the backend database. The Ground Control allows for staffs to make changes (with certain constraints) to assessments that are already open. Staffs can also choose to delete or to publish/unpublish uploaded assessments. Published assessments will be viewable by both staffs and students while unpublished assessments are only viewable by staffs.
+
+### Pull Requests
++ Frontend: [Refer to the frontend repository](https://github.com/source-academy/cadet-frontend/wiki/Staff-Dashboard/_edit#assessment-uploader)
++ Backend: To be added
+
+### Changelogs
++ Added various routes to handle the uploading/deleting/editing of assessments:
+  * `DELETE` `/assessments/:id`
+  * `POST` `/assessments`
+  * `POST` `/assessments/publish/:id`
+  * `POST` `/assessments/update/:id`
++ Modified and added various methods in `xml_parser`and in `assessments` to handle the additional routes. Methods in `xml_parser` now return either a `:bad_request` or `:forbidden` along with the error message if there is an error in parsing.
++ Modified how the `is_published` field for assessments work. When an assessment is unpublished, instead of being unviewable by all users, staffs and admins will now be able to view unpublished assessments.
++ Changed the `all_published_assessments` in `cadet/assessments/assessments.ex` to `all_assessments`. Returns all assessments/all published assessments depending on the role of the user.
++ Added `isPublished` field to `assessments_view`.
+
+**More to be added**
+
+### Outstanding Issues
++ Writing new tests for this component.
 
 # Playground Default Source Version Selector
 To be added
