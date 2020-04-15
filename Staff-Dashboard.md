@@ -46,4 +46,15 @@ As such, the Assessment Uploader also called the Ground Control provides a UI wh
 + Writing new tests for this component.
 
 # Playground Default Source Version Selector
-To be added
+The Playground Default Source Version Selector allows staff/admin to change the default source version of the playground as the semester progresses.
+
+### Pull Requests
++ Frontend: [Refer to the frontend repository](https://github.com/source-academy/cadet-frontend/wiki/Staff-Dashboard#playground-default-source-version-selector)
++ Backend: [PR 585](https://github.com/source-academy/cadet/pull/585)
+
+### Changelog
++ Added routes to handle the getting/updating of the default source version:
+  * `GET` `/chapter`
+  * `POST` `/chapter/update/:id`
++ Added a corresponding `ChaptersController`.
++ Created migration `Cadet.Repo.Migrations.CreateChaptersTable` and updated seed.
