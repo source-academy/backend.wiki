@@ -27,7 +27,7 @@ As such, the Assessment Uploader also called the Ground Control provides a UI wh
 
 ### Pull Requests
 + Frontend: [Refer to the frontend repository](https://github.com/source-academy/cadet-frontend/wiki/Staff-Dashboard/_edit#assessment-uploader)
-+ Backend: To be added
++ Backend: [PR 586](https://github.com/source-academy/cadet/pull/586)
 
 ### Changelogs
 + Added various routes to handle the uploading/deleting/editing of assessments:
