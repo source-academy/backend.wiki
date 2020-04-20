@@ -35,12 +35,14 @@ As such, the Assessment Uploader also called the Ground Control provides a UI wh
   * `POST` `/assessments`
   * `POST` `/assessments/publish/:id`
   * `POST` `/assessments/update/:id`
-+ Modified and added various methods in `xml_parser`and in `assessments` to handle the additional routes. Methods in `xml_parser` now return either a `:bad_request` or `:forbidden` along with the error message if there is an error in parsing.
++ Allows for updating of assessments by reuploading the assessment XML file. Only force updating would be allowed if the assessment is opened already.
++ Modified and added various methods in `xml_parser`and in `assessments` to handle the additional routes. The 'parse_xml' method now returns the error message if there is any error in parsing. This is done to allow the frontend to receive the error message.
 + Modified how the `is_published` field for assessments work. When an assessment is unpublished, instead of being unviewable by all users, staffs and admins will now be able to view unpublished assessments.
++ Assessments have the 'is_published' field set to false by default when it is parsed.
 + Changed the `all_published_assessments` in `cadet/assessments/assessments.ex` to `all_assessments`. Returns all assessments/all published assessments depending on the role of the user.
 + Added `isPublished` field to `assessments_view`.
-
-**More to be added**
++ XML files for assessments no longer require the 'startdate' and 'enddate' tags. The assessments will now have a default start date at 12pm three days after the day the assessment is uploaded at and the default close date is one week after the default start date.
++ Existing tests have been modified to accommodate the modifications made.
 
 ### Outstanding Issues
 + Writing new tests for this component.
