@@ -41,9 +41,6 @@ As such, the Assessment Uploader also called the Ground Control provides a UI wh
 + XML files for assessments no longer require the 'startdate' and 'enddate' tags. The assessments will now have a default start date at 12pm three days after the day the assessment is uploaded at and the default close date is one week after the default start date.
 + Existing tests have been modified to accommodate the modifications made.
 
-### Outstanding Issues
-+ Writing new tests for this component.
-
 # Playground Default Source Version Selector
 The Playground Default Source Version Selector allows staff/admin to change the default source version of the playground as the semester progresses.
 
