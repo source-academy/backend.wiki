@@ -17,9 +17,6 @@ The Source Academy does not have way for staff to keep track of each avenger's g
 + Added a HTTP `GET` route to `/groups` that returns the overviews of each group in the course. The overview contains the id of the group, the group name and the name of the group's Avenger.
 + Added a corresponding `GroupController` to handle the aforementioned `GET` request.
 
-### Outstanding Issues
-+ Writing new tests for this component.
-
 # Assessment Uploader
 The previous workflow for uploading assessments was very inconvenient, as feedbacked by the professors. The workflow involved uploading the assessment files to a bitbucket repository and the backend only pulls from this repository every hour. This means that assessments cannot be uploaded immediately to the Source Academy. On top of that, once assessments are open, they cannot be changed, not even a minor typo fix can be done without directly accessing the database.
 
