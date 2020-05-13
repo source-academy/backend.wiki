@@ -1,5 +1,3 @@
-# Assessments XML API
-
 This XML specification is only concerned with how XML renders in cadet. For example, unspecified [TEXT](#text) elements may not be rendered in cadet, but may be rendered in the generated pdf files.
 
 Each node may have `attributes`. Each node has either `children` nodes or a `value`. There are no empty elements.
