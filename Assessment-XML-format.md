@@ -52,10 +52,8 @@ Represents an assessment. **Required**.
 | attribute | details |
 | --- | --- |
 | coverimage | The thumbnail to show for this assessment. Must be a URL, i.e. not a file path. e.g. "https://http.cat/200". Optional.
-| duedate | The date and time to close this assessment. Must be ISO 8601 compliant; must include date, time, and time offset.
 | kind | The kind of assessment. Can be "mission", "contest", "quest", or "path".
 | number | The string identifier the relative position of this assessment. Must be unique among assessments.
-| startdate | The date and time to release this assessment. Must be ISO 8601 compliant; must include date, time, and time offset.
 | title | The title of this assessment.
 | story | The story XML to load. Must correspond to the filename of a story XML file, e.g. "mission-2", "sidequest-2.1". Optional.|
 | access | Access control for the assessment. Can eitherbe set to "public" or "private". Defaults to "public".
@@ -74,10 +72,8 @@ Example
 <TASK
   access="public"
   coverimage="http://via.placeholder.com/350x150"
-  duedate="2018-08-24T23:59+08"
   kind="mission"
   number="M2A"
-  startdate="2018-08-24T23:59+08"
   title="Beyond the Second Dimension"
   story="mission-2"
 >
@@ -531,10 +527,8 @@ Text representing a valid JavaScript program to be eval'd. The return value of t
 ************************************************************************ -->
 <TASK
   coverimage="http://via.placeholder.com/350x150"
-  duedate="2018-09-20T23:59+08"
   kind="mission"
   number="M99"
-  startdate="2018-08-24T23:59+08"
   title="Simple Stuff"
   story="mission-99"
 >
