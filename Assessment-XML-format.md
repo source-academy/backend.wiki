@@ -8,13 +8,8 @@ Each element is marked as `required` or `optional`. A `required` element is comp
 
 You may assume that each element must be unique (i.e. only one exists per parent), unless specified as "can have many".
 
-## Source Academy 1920 Changes from Source Academy 18/19
-- Removed GRADER
-- Added PREPEND, POSTPEND, TESTCASES
-- Client-side autograding will be in the form of PREPEND + STUDENT + PUBLIC
-- Server-side autograding will be in the form of PREPEND + STUDENT + POSTPEND + PUBLIC/PRIVATE
-- EXTERNAL in DEPLOYMENT and GRADERDEPLOYMENT
-- Added IMPORT in DEPLOYMENT and GRADERDEPLOYMENT (to be used in AY 20/21)
+## Source Academy 2021 Changes from Source Academy 1920
+- Removed startdate and duedate from TASK; these are now entered through the staff dashboard
 
 ## Contents
 - [TASK](#task)
