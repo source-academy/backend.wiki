@@ -23,7 +23,7 @@ The previous workflow for uploading assessments was very inconvenient, as feedba
 As such, the Assessment Uploader also called the Ground Control provides a UI where the staffs can upload the assessment files anytime they want and it will be immediately parsed and uploaded into the backend database. The Ground Control allows for staffs to make changes (with certain constraints) to assessments that are already open. Staffs can also choose to delete or to publish/unpublish uploaded assessments. Published assessments will be viewable by both staffs and students while unpublished assessments are only viewable by staffs.
 
 ### Pull Requests
-+ Frontend: [Refer to the frontend repository](https://github.com/source-academy/cadet-frontend/wiki/Staff-Dashboard/_edit#assessment-uploader)
++ Frontend: [Refer to the frontend repository](https://github.com/source-academy/cadet-frontend/wiki/Staff-Dashboard#assessment-uploader)
 + Backend: [PR 586](https://github.com/source-academy/cadet/pull/586)
 
 ### Changelogs
