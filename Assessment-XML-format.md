@@ -1,1 +1,1 @@
-See https://github.com/source-academy/general/blob/master/instructor/assessment/README.md
+See https://github.com/source-academy/general/blob/master/educator/assessment/README.md
