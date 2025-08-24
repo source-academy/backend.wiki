@@ -1,3 +1,5 @@
+# 2025 CP3108A: Team Notebooks
+
 This project aims to create a Notebook functionality similar to Jupyter Notebooks in Source Academy for students and lecturers. This involves resolving the issues that the current ‘Stories’ has.
 
 The aim of the backend improvements are:
@@ -5,11 +7,11 @@ The aim of the backend improvements are:
 * Combine authentication and other functionality with the main ‘Source Academy’ backend
 * Allow auto save of notebook cells
 
-# Pull Requests
+## Pull Requests
 Frontend - [PR 3121](https://github.com/source-academy/frontend/pull/3121) see frontend wiki for more information
 Backend - [PR 1246](https://github.com/source-academy/backend/pull/1246)
 
-# Combine backends
+## Combine backends
 [Stories Backend](https://github.com/source-academy/stories-backend)
 These are the tables in the stories backend that correspond to the source academy backend
 | SA backend | Stories |
@@ -23,7 +25,7 @@ These are the tables in the stories backend that correspond to the source academ
 
 Note: The stories table in SA is for games and not the same as the stories-backend stories, which is why we renamed to notebooks
 
-# Notebook tables
+## Notebook tables
 While we combine the backends, we have to change the way stories are stored. The previous stories-backend implementation simply stored stories as a long string, as users have to edit and then save the markdown. However, the new implementation, Notebooks, allows creating notebook cells with a better UI, just like in jupyter notebooks. This results in three tables instead of one: Notebooks, Cells, Environment.
 <img width="568" height="488" alt="image" src="https://github.com/user-attachments/assets/e8f28c0a-4bd9-4d10-b5d6-8442db4b0960" />
 
