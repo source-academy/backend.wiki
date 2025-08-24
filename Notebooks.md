@@ -1,6 +1,6 @@
 # 2025 CP3108A: Team Notebooks
 
-This project aims to create a Notebook functionality similar to Jupyter Notebooks in Source Academy for students and lecturers. This involves resolving the issues that the current ‘Stories’ has.
+This project aims to create a Notebook functionality similar to Jupyter Notebooks in Source Academy for students and lecturers. This involves resolving the issues that the current ‘Stories’ has. This can be useful for personal notetaking, and definitely for lectures as currently lecture slides have many links that lead to source academy playground, but it would be great if it is possible to combine all these code snippets into one notebook so lecturers can better explain the codes and students can run the codes and try them out during lecture or in their own revision.
 
 The aim of the backend improvements are:
 * Move 'Stories' golang backend to 'Source Academy' elixir backend
@@ -35,6 +35,9 @@ Notebooks:
 
 Cells:
 * index vs id: Autosaving of cells (when the user edits a cell, call the backend to update the cell) and being able to delete and reorder cells to any index is a new feature, different from stories. So, there is the index of cells which will be updated rather than using the id. The index can then be extracted in ascending order when building the notebook again. The logic for changing the indexes is currently in the frontend.
+
+Environment:
+An environment table was created as we allow users to create their own names for environments that can be shared between many cells. For example, they can have one environment called iterFib that uses source 2 and have multiple different cells that share this environment throughout the notebook. This allows students to take notes in a notebook and not be limited to one source variant.
 
 Note for the retrieval of notebooks, it is separated into two functions:
 * Published notebooks - everyone can see this, and admin for the course should be able to edit this while others can only view
